@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>JhonatanG-DEV | Desarrollador web FullStack</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js"></script>
+</head>
+
+<body class="font-body-md text-body-md antialiased">
+    <!-- Top Navigation Bar -->
+    <nav class="fixed top-0 w-full z-50 bg-surface/70 backdrop-blur-md border-b border-outline-variant/20 shadow-sm">
+        <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto">
+            <div class="font-headline-md text-headline-md font-bold text-on-surface">JhonatanG-DEV</div>
+            <div class="hidden md:flex items-center gap-8">
+                <a class="font-label-mono text-label-mono text-secondary relative active-nav-link hover:text-secondary transition-colors duration-200" href="#">Inicio</a>
+                <a class="font-label-mono text-label-mono text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#about">Sobre mí</a>
+                <a class="font-label-mono text-label-mono text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#projects">Proyectos</a>
+            </div>
+            <button class="bg-secondary text-on-secondary px-6 py-2 font-label-mono text-label-mono font-bold hover:scale-105 transition-transform active:scale-95">Contrátame</button>
+        </div>
+    </nav>
+    <main class="mt-20">
+        <!-- Hero Section -->
+        <section class="relative min-h-[921px] flex flex-col items-center justify-center text-center px-margin-mobile md:px-margin-desktop py-20 overflow-hidden">
+            <div class="absolute inset-0 z-0 opacity-20 pointer-events-none">
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-secondary/10 rounded-full blur-[120px]"></div>
+            </div>
+            <div class="relative z-10 max-w-4xl mx-auto">
+                <div class="font-label-mono text-label-mono text-secondary mb-6 uppercase tracking-widest opacity-80">Desarrollador Full Stack</div>
+                <h1 class="font-display-xl-mobile md:text-display-xl md:font-display-xl mb-8 leading-tight">
+                    Construyendo el <span class="text-secondary">futuro</span> de la web
+                </h1>
+                <p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-2xl mx-auto leading-relaxed">
+                    Creo experiencias web de alto rendimiento, accesibles y atractivas que combinan precisión arquitectónica con creatividad.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                    <a class="w-full sm:w-auto px-10 py-4 bg-secondary text-on-secondary font-label-mono text-label-mono font-bold cyan-glow transition-all" href="#projects">
+                        Ver proyectos
+                    </a>
+                    <a class="w-full sm:w-auto px-10 py-4 border border-secondary text-secondary font-label-mono text-label-mono font-bold hover:bg-secondary/10 transition-all" href="#about">
+                        Hablemos
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Featured Projects Section -->
+        <section class="py-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="projects">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                <div>
+                    <h2 class="font-headline-lg text-headline-lg mb-4">Proyectos destacados</h2>
+                    <p class="text-on-tertiary-container max-w-md">Una selección curada de arquitecturas digitales robustas, diseñadas para escalar y rendir al máximo.</p>
+                </div>
+                <div class="font-label-mono text-label-mono text-secondary underline cursor-pointer">Ver todos los sistemas</div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="glass-panel group relative flex flex-col h-full hover:border-secondary transition-all duration-300">
+                    <div class="aspect-video overflow-hidden border-b border-outline-variant/20">
+                        <img alt="E-commerce de productos caninos y felinos" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Interfaz de tienda en línea para productos caninos y felinos, con catálogo de artículos, carrito de compras y panel de gestión integrado."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwQnFP_VzQ9K7_XFgPRm099VWr2Bg1V9OoBbRphkkdHzu-Db2uuuv31Nl_k8sFfXjnIjpcq7OHwXErjcgLGqqdLoI3lO5aF34RU2MbxNXNKhiSKHnGx2g8At1MXTfywTk4mA5J9atqu4C6yq_7c0nXHUjCtxpLxe9Fm3Ax0yxJcVQ5Mx-b4dHt4-Yyl9Yd3jQWtA1S_x6gvoGXnP4X0pF4ujiYlBRNk5SO3v56hl_8tshYdDDAr09Y-4GmlTxLVC903R-TgUDYHQPJ"
+                        />
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex gap-2 mb-4">
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">JavaScript</span>
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">PHP</span>
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">MySQL</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md mb-2 group-hover:text-secondary transition-colors">E-commerce mascotas</h3>
+                        <p class="text-on-surface-variant text-sm mb-6 flex-grow">Tienda en línea de productos caninos y felinos con catálogo, carrito de compras y gestión de pedidos, desarrollada con JavaScript, PHP y MySQL.</p>
+                        <div class="mt-auto">
+                            <span class="material-symbols-outlined text-secondary float-right">arrow_outward</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="glass-panel group relative flex flex-col h-full hover:border-secondary transition-all duration-300">
+                    <div class="aspect-video overflow-hidden border-b border-outline-variant/20">
+                        <img alt="Sistema de administración de trabajadores" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Panel administrativo con módulos de trabajadores, contabilidad básica y gestión de turnos en una interfaz moderna con Tailwind CSS."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrf_BaelGtqy_3VGKSghfoYoGcDr1tPc2iU21PP3WKMVqeozJdVMEaO3yru8XQM_LIiOUy-QS_cdR6UuXSUuU1d1b_-vG4UqU1X_VE3R7E0XKZdp35l-G5D_A0hTuBC6CkEdK2Kwsl7yT1mGPjM5OOx2T1ZaZAOYRmZ2pv8nTo02XI9BNtyeYTsdgbozWLOmLaGbpRI3O8n39PNSJ46qvA-gXOVq3H6S2pe4y-4xXmBXE4XDb2geczEmkmXIzUGFvWqMe4fBJmQj0J"
+                        />
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex gap-2 mb-4 flex-wrap">
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">JavaScript</span>
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">PHP</span>
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">MySQL</span>
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">Tailwind</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md mb-2 group-hover:text-secondary transition-colors">Gestión laboral y contable</h3>
+                        <p class="text-on-surface-variant text-sm mb-6 flex-grow">Sistema de administración de trabajadores con contabilidad básica y manejo de turnos, construido con JavaScript, PHP, MySQL y Tailwind CSS.</p>
+                        <div class="mt-auto">
+                            <span class="material-symbols-outlined text-secondary float-right">arrow_outward</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="glass-panel group relative flex flex-col h-full hover:border-secondary transition-all duration-300">
+                    <div class="aspect-video overflow-hidden border-b border-outline-variant/20">
+                        <img alt="Sitio de marketing SaaS" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A macro shot of a sleek SaaS landing page design on a laptop screen. The design features elegant typography, layered glassmorphic hero sections, and high-performance layout patterns. The color palette is composed of monochromatic slates and deep blacks, punctuated by sharp electric blue call-to-action buttons. The lighting is low-key and dramatic, reflecting the high-end software engineer aesthetic of the portfolio."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Op1CnUj3zyaC7ZJc4H53coUUP2RnWH3db-mz-bHl7p--c6PjiR-QADNLNk0pYh7sVEpvf7Vhpavyv38VL-2IjG9b9rtw7iRJ4mtXcGCxJvBY0Yq41m638S28eZaSE_ugk3R7AYDnnOpmtcZxUaBqd5r6LH1kgNB9fZ62Sg7Yhj_XjmZ238l2Dqfa2x88R0W6lDblLIQP7lDsRwAjyBw2sqW6wRkmIiIELz0qCXYdYsjrEnreJxZwx6Yf7wcbeF85HVpwdKmB5HPr"
+                        />
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex gap-2 mb-4">
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">Tailwind</span>
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">Framer Motion</span>
+                            <span class="font-label-mono text-[10px] px-2 py-0.5 border border-secondary/30 bg-secondary/5 text-secondary uppercase">SEO</span>
+                        </div>
+                        <h3 class="font-headline-md text-headline-md mb-2 group-hover:text-secondary transition-colors">Sitio de marketing SaaS</h3>
+                        <p class="text-on-surface-variant text-sm mb-6 flex-grow">Embudo de conversión optimizado con componentes 3D interactivos y arquitectura orientada al rendimiento.</p>
+                        <div class="mt-auto">
+                            <span class="material-symbols-outlined text-secondary float-right">arrow_outward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Me Section -->
+        <section class="py-24 bg-surface-container-low" id="about">
+            <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="aspect-square w-full max-w-md mx-auto glass-panel p-4 rotate-3 group hover:rotate-0 transition-transform duration-500">
+                        <img alt="Desarrollador profesional programando en su escritorio" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="Desarrollador en un entorno de trabajo moderno, frente a monitores con código en pantalla, en un ambiente profesional orientado al desarrollo de software."
+                            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&amp;fit=crop&amp;w=800&amp;h=800&amp;q=85"
+                        />
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-secondary/20 rounded-full blur-3xl"></div>
+                </div>
+                <div>
+                    <div class="font-label-mono text-label-mono text-secondary mb-4">Filosofía de ingeniería</div>
+                    <h2 class="font-headline-lg text-headline-lg mb-8">Programar es lo que más me mueve.</h2>
+                    <div class="space-y-6 text-on-surface-variant leading-relaxed">
+                        <p>Soy desarrollador web con experiencia creando proyectos reales: un e-commerce de productos para mascotas y un sistema de gestión de trabajadores con contabilidad y turnos. Me gusta llevar una idea desde cero hasta algo que funcione de verdad.</p>
+                        <p>Mi stack principal es <span class="text-on-surface">JavaScript</span>, <span class="text-on-surface">PHP</span> y <span class="text-on-surface">MySQL</span>, y también trabajo con <span class="text-on-surface">Python</span>, <span class="text-on-surface">Tailwind CSS</span>, <span class="text-on-surface">React</span> y <span class="text-on-surface">Next.js</span>. Siempre estoy aprendiendo algo nuevo para mejorar lo que construyo.</p>
+                        <p>La programación no es solo mi trabajo: es una obsesión. Puedo pasar horas frente al editor, depurando, probando y mejorando código, porque disfruto el proceso tanto como el resultado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skills Section -->
+        <section class="py-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto text-center">
+            <h2 class="font-headline-lg text-headline-lg mb-16">Stack técnico</h2>
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-8">
+                <!-- Skill 1 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">JavaScript</span>
+                </div>
+                <!-- Skill 2 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">Python</span>
+                </div>
+                <!-- Skill 3 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">PHP</span>
+                </div>
+                <!-- Skill 4 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">MySQL</span>
+                </div>
+                <!-- Skill 5 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" alt="Next.js" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">Next.js</span>
+                </div>
+                <!-- Skill 6 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">React</span>
+                </div>
+                <!-- Skill 7 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">Node.js</span>
+                </div>
+                <!-- Skill 8 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">TypeScript</span>
+                </div>
+                <!-- Skill 9 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">PostgreSQL</span>
+                </div>
+                <!-- Skill 10 -->
+                <div class="flex flex-col items-center gap-4 group">
+                    <div class="w-16 h-16 glass-panel flex items-center justify-center rounded-xl group-hover:border-secondary transition-all">
+                        <img class="skill-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" width="32" height="32" loading="lazy" />
+                    </div>
+                    <span class="font-label-mono text-label-mono">AWS</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant/20 w-full py-12">
+        <div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-gutter">
+            <div class="flex flex-col items-center md:items-start gap-2">
+                <div class="font-label-mono text-label-mono font-bold text-primary">JhonatanG-DEV</div>
+                <p class="font-body-md text-body-md text-on-tertiary-container">© 2026 JhonatanG-DEV. Diseñado para el rendimiento.</p>
+            </div>
+            <div class="flex gap-8">
+                <a class="font-body-md text-body-md text-on-tertiary-container hover:text-secondary transition-colors" href="#">GitHub</a>
+                <a class="font-body-md text-body-md text-on-tertiary-container hover:text-secondary transition-colors" href="#">LinkedIn</a>
+                <a class="font-body-md text-body-md text-on-tertiary-container hover:text-secondary transition-colors" href="#">Twitter</a>
+                <a class="font-body-md text-body-md text-on-tertiary-container hover:text-secondary transition-colors" href="#">Correo</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        // Smooth scroll implementation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Simple scroll parallax effect for glass cards
+        window.addEventListener('scroll', () => {
+            const panels = document.querySelectorAll('.glass-panel');
+            const scrolled = window.pageYOffset;
+            panels.forEach(panel => {
+                const speed = 0.05;
+                const rect = panel.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    const yPos = -(scrolled * speed);
+                    // panel.style.transform = `translateY(${yPos}px)`;
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
